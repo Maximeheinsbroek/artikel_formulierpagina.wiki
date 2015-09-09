@@ -1,119 +1,128 @@
-<!doctype html>
-<html>
-<head>
-    <title>Formulierpagina</title>
-    <meta charset=utf-8>
-</head>
-<body>
-	<header> 
-		<h1>Aanmelden</h1>
-
-		<p>Bent u geïnteresseerd in samenwerken met CMD Amsterdam? Dat kan! Tijdens de opleiding werken studenten aan projecten voor echte opdrachtgevers. Ook lopen de studenten stage, in het tweede en afstudeerjaar.</p>
-	</header>
+<!DOCTYPE html>
+<html lang="en">
+    <head> 
+    <meta charset="UTF-8">
+    <title> Aanmelden </title>
+    </head>
+    
+<body> 
+<article> 
+<header><h1>Aanmelden</h1></header>
 
 
-		<p>CMD Amsterdam zoekt altijd naar positieve verbindingen met de creatieve stad Amsterdam.</p>
-		<p>Voor het aanmelden van stageplekken of projecten kunt u onderstaand formulier invullen. Wij nemen zo nodig contact met u op nadat het formulier is verstuurd. </p>
-		<p>Voor vragen of opmerkingen kunt u contact [link: contact] met ons op.</p>
+
+<p>Bent u geïnteresseerd in samenwerken met CMD Amsterdam? Dat kan!!
+Tijdens de opleiding werken studenten aan projecten voor echte opdrachtgevers. Ook lopen de studenten stage, in het tweede en afstudeerjaar. </p>
+
+<p><em>CMD Amsterdam zoekt altijd naar positieve verbindingen met de creatieve stad Amsterdam.</em></p>
+
+<p>Voor het aanmelden van stageplekken of projecten kunt u onderstaand formulier invullen. Wij nemen zo nodig contact met u op nadat het formulier is verstuurd. 
+Voor vragen of opmerkingen kunt u contact [link: contact] met ons op.</p>
+    
 
 <form>
-	<fieldset>
-		<legend>Contactgegevens:</legend>
-		<label for="Naam"> Naam: </label>
-		<input type="text"></input>
-		<label for="Bedrijf"> Bedrijf: </label>
-		<input type="text"></input>
-		<label for="Adres"> Adres: </label>
-		<input type="text"></input>
-		<label for="Postcode"> Postcode: </label>
-		<input type="text"></input>
-		<label for="Plaats"> Plaats: </label>
-		<input type="text"></input>
-		<label for="Telefoon"> Telefoon: </label>
-		<input type="phone"></input>
-		<label for="Email"> Email: </label>
-		<input type="email"></input>
+<fieldset>
+    <legend> Contactgegevens: </legend>
+        
+        <label id="Naam"> Naam: 
+        <input type="text"/> </label> <br>
+        <label id="Bedrijf"> Bedrijf:
+        <input type="text"/> </label> <br>
+        <label id="Postcode"> Postcode: 
+        <input type="text" id="postcode" pattern="[1-9][0-9]{3}\s?[a-zA-Z]{2}"/></label> <br>
+        <label id="Adres"> Adres: 
+        <input type="text"/> </label> <br>
+        <label id="Plaats"> Plaats: 
+        <input type="text"/> </label> <br>
+        <label id="Telefoon"> Telefoon: 
+        <input type="tel"/> </label> <br>
+        <label id="Email"> Email: 
+        <input type="email"/> </label> <br>
 
-		<p>Ik wil mijn aanmelden:</p>
-		<select name="keuze">
-			<option value="voor een project"> Voor een project</option>
-			<option value="Als stagebedrijf"> Als stagebedrijf</option>
-		</select>
-	</fieldset>
+</fieldset>
+
+<fieldset>
+    <p> Ik wil mijn aanmelden: </p>
+        
+        <select name="Keuze">
+            <option value="Project"> Voor een project </option>
+            <option value="Stage"> Als stagebedrijf</option>
+        </select>
+
+</fieldset>
+
+  
+<fieldset>
+
+    <legend>Project</legend>
+      
+                <label>Titel:
+				<input type="text" id="titel"></label> <br>
+				<label>Opdrachtomschrijving:
+				<input type="text" id="opdracht"></label> <br>
+                <label>Doelgroepomschrijving:
+				<input type="text" id="doelgroep"></label> <br>
+                <label>Looptijd:
+				<input type="text" id="looptijd"></label> <br>
+                <label>Deadline:
+                <input type="date" id="deadline"></label> <br>
+							
+    
+    <p>Geschikt voor:</p>
+							
+                <label>Eerstejaars studenten
+				<input type="checkbox" id="eerstejaars" value="eerstejaars"></label>
+                <label>Tweedejaars studenten
+				<input type="checkbox" id="tweedejaars" value="tweedejaars"></label>
+                <label>Derdejaars studenten
+				<input type="checkbox" id="derdejaars" value="derdejaars"></label>		
+                <label>Afstudeer studenten
+                <input type="checkbox" id="afstudeer" value="afstudeer"></label>		
+                <label>Onbekend
+				<input type="checkbox" name="onbekend" value="onbekend"></label>
+					
+
+</fieldset>
+
+
+<fieldset>
+    
+    <legend>Stage</legend>
+
+    <p>Geschikt voor:</p>
+                
+                <label>Tweedejaars studenten
+				<input type="checkbox" id="tweedejaarsstage" value="tweedejaarsstage"> </label>
+						
+                <label>Afstudeer studenten
+				<input type="checkbox" id="afstudeerstage" value="afstudeerstage"></label>
+    
+                    
+    <p>Hoe lang is de stage?</p>
+				
+                <label>10 weken
+				<input type="radio" id="tienweken" value="tienweken"></label>
+				
+                <label>20 weken
+				<input type="radio" id="twintigweken" value="twintigweken"></label>	
+						
+                    
+    <ul>
+        <li>
+				<label>Begindatum:
+				<input type="date" id="begindatum"></label>
+        </li>	
+							
+        <li>
+				<label>Beschrijving werkzaamheden:
+				<input type="text" id="werkzaamheden"></label>
+        </li>
+    </ul>
+					
+</fieldset>
 </form>
 
-
-	<fieldset>
-	
-		<legend>Project</legend> 
-	<ol> 
-		<li> <label for"titel"> Titel: </label>
-			 <input type="text"></input> </li>
-		<li> <label type="Opdrachtomschrijving"> Opdrachtomschrijving: </label> 
-			 <input type"text"></input></li>
-		<li> <label for"doelgroepomschrijving"> Doelgroepomschrijving: </label>
-			 <input type="text"></input> </li>	
-		<li> <label for"Doelstelling"> Doelstelling/intentie van het project: </label>
-			 <input type="text"></input> </li>
-		<li> <label for"Looptijd"> Looptijd: </label>
-			 <input type="text"></input> </li>
-		<li> <label for"deadline"> Deadline: </label>
-			 <input type="date"></input> </li>
-		
-	</ol>
-
-	<label>Geschikt voor:</label>
-		<select>
-			<option value="eerstejaars_studenten">eerstejaars studenten</option>
-			<option value="tweedejaars_studenten">tweedejaars studenten</option>
-			<option value="derdejaars_studenten">derdejaars studenten</option>
-			<option value="afstudeer_studenten">afstudeer studenten</option>
-			<option value="onbekend">onbekend</option>
-		</select>
-
-	</fieldset>
-
-	<fieldset>
-		
-		<legend>Stage</legend>
-		
-	<label>geschikt voor:</label>
-		
-		<select>
-			<option value="eerstejaars_studenten">eerstejaars studenten</option>
-			<option value="afstudeer_studenten">afstudeer studenten</option>
-			<option value="onbekend">onbekend</option>
-		</select>
-		
-	<label>Hoe lang is de stage?</label>
-		<select>
-			<option value="10_weken"> 10 weken</option>
-			<option value="20_weken"> 20 weken</option>
-		</select>
-		
-	<label for="begindatum"> Begindatum:</label>
-		<input type="date"></input>
-
-		<label for="werkzaamheden"> Beschrijving werkzaamheden: </label>
-		<input type="text"></input>
-
-	<label>Beschrijving stagebedrijf:</label>
-		<label for"bedrijfsnaam"> Bedrijfsnaam: </label>
-		<input type="text"></input>
-		<label for"adres"> Adres: </label>
-		<input type="text"></input>
-		<label for"postcode"> Postcode: </label>
-		<input type="text"></input>
-		<label for"plaats"> Plaats: </label>
-		<input type=""></input>
-		<label for"Sector"> Sector: </label>
-		<input type="text"></input>
-		<label for"corebusiness"> Corebusiness: </label>
-		<input type="text"></input>
-
-
-	</fieldset>
-
-
+    
+    
+</article>
 </body>
-</html>
